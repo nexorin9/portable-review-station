@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} - 等级评审自查报告</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            color: #2d3748;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .header .subtitle {
+            color: #718096;
+            font-size: 14px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .stat-card.green { background: linear-gradient(135deg, #48bb78 0%, #38a169100%); }
+        .stat-card.yellow { background: linear-gradient(135deg, #ecc94b 0%, #d69e2e 100%); }
+        .stat-card.red { background: linear-gradient(135deg, #fc8181 0%, #f56565 100%); }
+        .stat-card .value {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .stat-card .label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .card h2 {
+            color: #2d3748;
+            font-size: 20px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .chart-container {
+            position: relative;
+            height: 300px;
+            margin-bottom: 20px;
+        }
+        .chart-container.small {
+            height: 250px;
+        }
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background: #f7fafc;
+            color: #4a5568;
+            font-weight: 600;
+        }
+        tr:hover {
+            background: #f7fafc;
+        }
+        .priority-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .priority-1 { background: #c6f6d5; color: #276749; }
+        .priority-2 { background: #fefcbf; color: #975a16; }
+        .priority-3 { background: #fed7d7; color: #c53030; }
+        .gap-indicator {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .gap-low { background: #c6f6d5; color: #276749; }
+        .gap-medium { background: #fefcbf; color: #975a16; }
+        .gap-high { background: #fed7d7; color: #c53030; }
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏥 {{title}}</h1>
+            <p class="subtitle">生成时间: {{generated_at}} | 数据来源: 便携式等级评审自查站</p>
+            <div class="stats-grid">
+                <div class="stat-card {{total_score_class}}">
+                    <div class="value">{{total_score}}</div>
+                    <div class="label">总分 / 满分</div>
+                </div>
+                <div class="stat-card {{pass_rate_class}}">
+                    <div class="value">{{pass_rate}}%</div>
+                    <div class="label">达标率</div>
+                </div>
+                <div class="stat-card red">
+                    <div class="value">{{overall_gap}}</div>
+                    <div class="label">总体差距</div>
+                </div>
+                <div class="stat-card">
+                    <div class="value">{{dimension_count}}</div>
+                    <div class="label">评审维度</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="two-col">
+            <div class="card">
+                <h2>📊 各维度得分雷达图</h2>
+                <div class="chart-container">
+                    <canvas id="radarChart"></canvas>
+                </div>
+            </div>
+            <div class="card">
+                <h2>📈 指标差距条形图 (Top 15)</h2>
+                <div class="chart-container small">
+                    <canvas id="gapBarChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🎯 整改优先级清单</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>优先级</th>
+                        <th>编码</th>
+                        <th>指标名称</th>
+                        <th>维度</th>
+                        <th>差距分</th>
+                        <th>优先级得分</th>
+                    </tr>
+                </thead>
+                <tbody id="priorityTableBody">
+                    {{priority_rows}}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>📋 各维度得分详情</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>维度</th>
+                        <th>权重</th>
+                        <th>得分</th>
+                        <th>满分</th>
+                        <th>达标率</th>
+                    </tr>
+                </thead>
+                <tbody id="dimensionTableBody">
+                    {{dimension_rows}}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <p>便携式等级评审自查站 v1.0.0 | 医务科/信息科专用工具</p>
+        </div>
+    </div>
+
+    <script>
+        // 雷达图数据
+        const radarData = {{radar_chart_data}};
+
+        // 差距条形图数据
+        const gapBarData = {{gap_bar_chart_data}};
+
+        // 注册中文语言
+        Chart.defaults.font.family = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+        Chart.defaults.color = '#4a5568';
+
+        // 渲染雷达图
+        const radarCtx = document.getElementById('radarChart').getContext('2d');
+        new Chart(radarCtx, {
+            type: 'radar',
+            data: {
+                labels: radarData.labels,
+                datasets: [{
+                    label: '得分率',
+                    data: radarData.scores,
+                    fill: true,
+                    backgroundColor: 'rgba(102, 126, 234, 0.2)',
+                    borderColor: 'rgba(102, 126, 234, 1)',
+                    pointBackgroundColor: 'rgba(102, 126, 234, 1)',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: 'rgba(102, 126, 234, 1)'
+                }, {
+                    label: '满分线',
+                    data: radarData.maxScores,
+                    fill: false,
+                    backgroundColor: 'rgba(118, 75, 162, 0.1)',
+                    borderColor: 'rgba(118, 75, 162, 0.5)',
+                    borderDash: [5, 5],
+                    pointRadius: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: {
+                            stepSize: 20
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+
+        // 渲染差距条形图
+        const gapBarCtx = document.getElementById('gapBarChart').getContext('2d');
+        new Chart(gapBarCtx, {
+            type: 'bar',
+            data: {
+                labels: gapBarData.labels,
+                datasets: [{
+                    label: '差距分',
+                    data: gapBarData.gaps,
+                    backgroundColor: gapBarData.colors,
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: '差距分'
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

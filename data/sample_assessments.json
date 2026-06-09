@@ -1,0 +1,1225 @@
+{
+  "hospital_export": {
+    "exported_at": "2026-06-09T09:05:12.759161",
+    "departments": [
+      {
+        "department": {
+          "name": "妇产科"
+        },
+        "records": [
+          {
+            "indicator_code": "D1-001",
+            "self_score": 3.3,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D1-002",
+            "self_score": 8.0,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "张三",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D1-003",
+            "self_score": 2.5,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D1-004",
+            "self_score": 9.6,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "张三",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D1-005",
+            "self_score": 3.8,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D1-006",
+            "self_score": 0.4,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D1-007",
+            "self_score": 4.7,
+            "evidence": "已完成自查整改，形成报告存档",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-001",
+            "self_score": 3.5,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-002",
+            "self_score": 13.8,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-003",
+            "self_score": 7.0,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "李四",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-004",
+            "self_score": 9.2,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-005",
+            "self_score": 7.7,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "李四",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-006",
+            "self_score": 3.5,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-007",
+            "self_score": 8.4,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-008",
+            "self_score": 8.5,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-009",
+            "self_score": 3.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-010",
+            "self_score": 7.8,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "周七",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-011",
+            "self_score": 2.3,
+            "evidence": "符合相关规定要求",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-012",
+            "self_score": 3.3,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D2-013",
+            "self_score": 4.9,
+            "evidence": "已完成自查整改，形成报告存档",
+            "assessor": "周七",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-001",
+            "self_score": 12.7,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-002",
+            "self_score": 3.5,
+            "evidence": "符合相关规定要求",
+            "assessor": "李四",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-003",
+            "self_score": 5.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-004",
+            "self_score": 4.5,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-005",
+            "self_score": 8.7,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-006",
+            "self_score": 2.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "李四",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-007",
+            "self_score": 6.9,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-008",
+            "self_score": 7.0,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-009",
+            "self_score": 7.3,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "周七",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D3-010",
+            "self_score": 1.3,
+            "evidence": "符合相关规定要求",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-001",
+            "self_score": 2.1,
+            "evidence": "符合相关规定要求",
+            "assessor": "张三",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-002",
+            "self_score": 3.5,
+            "evidence": "符合相关规定要求",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-003",
+            "self_score": 4.9,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-004",
+            "self_score": 1.0,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-005",
+            "self_score": 5.3,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-006",
+            "self_score": 3.8,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-007",
+            "self_score": 7.7,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-008",
+            "self_score": 3.5,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D4-009",
+            "self_score": 1.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "周七",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-001",
+            "self_score": 6.2,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-002",
+            "self_score": 3.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-003",
+            "self_score": 7.1,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "张三",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-004",
+            "self_score": 6.9,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-005",
+            "self_score": 1.6,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-006",
+            "self_score": 8.9,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-007",
+            "self_score": 8.7,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D5-008",
+            "self_score": 8.1,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-001",
+            "self_score": 3.3,
+            "evidence": "符合相关规定要求",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-002",
+            "self_score": 2.8,
+            "evidence": "符合相关规定要求",
+            "assessor": "张三",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-003",
+            "self_score": 1.1,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "李四",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-004",
+            "self_score": 4.6,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-005",
+            "self_score": 5.3,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-006",
+            "self_score": 8.1,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "张三",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-007",
+            "self_score": 6.7,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "周七",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-008",
+            "self_score": 5.5,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "李四",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-009",
+            "self_score": 3.7,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          },
+          {
+            "indicator_code": "D6-010",
+            "self_score": 4.3,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-18 09:05:12"
+          }
+        ]
+      },
+      {
+        "department": {
+          "name": "门诊部"
+        },
+        "records": [
+          {
+            "indicator_code": "D1-001",
+            "self_score": 8.3,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D1-002",
+            "self_score": 8.2,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D1-003",
+            "self_score": 6.6,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D1-004",
+            "self_score": 6.1,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D1-005",
+            "self_score": 3.5,
+            "evidence": "符合相关规定要求",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D1-006",
+            "self_score": 2.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D1-007",
+            "self_score": 0.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-001",
+            "self_score": 3.5,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-002",
+            "self_score": 7.6,
+            "evidence": "符合相关规定要求",
+            "assessor": "李四",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-003",
+            "self_score": 6.6,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-004",
+            "self_score": 2.4,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-005",
+            "self_score": 4.1,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-006",
+            "self_score": 7.3,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-007",
+            "self_score": 5.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-008",
+            "self_score": 2.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-009",
+            "self_score": 2.2,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-010",
+            "self_score": 7.2,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-011",
+            "self_score": 7.1,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-012",
+            "self_score": 2.4,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D2-013",
+            "self_score": 1.0,
+            "evidence": "符合相关规定要求",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-001",
+            "self_score": 10.3,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "李四",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-002",
+            "self_score": 2.2,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-003",
+            "self_score": 5.7,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-004",
+            "self_score": 2.1,
+            "evidence": "符合相关规定要求",
+            "assessor": "张三",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-005",
+            "self_score": 4.6,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-006",
+            "self_score": 3.6,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-007",
+            "self_score": 2.6,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "张三",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-008",
+            "self_score": 4.7,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-009",
+            "self_score": 9.0,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D3-010",
+            "self_score": 4.2,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-001",
+            "self_score": 8.8,
+            "evidence": "符合相关规定要求",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-002",
+            "self_score": 7.5,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-003",
+            "self_score": 0.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-004",
+            "self_score": 0.8,
+            "evidence": "符合相关规定要求",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-005",
+            "self_score": 1.5,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-006",
+            "self_score": 2.2,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-007",
+            "self_score": 5.9,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "张三",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-008",
+            "self_score": 1.5,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "张三",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D4-009",
+            "self_score": 6.5,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-001",
+            "self_score": 3.1,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-002",
+            "self_score": 3.4,
+            "evidence": "符合相关规定要求",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-003",
+            "self_score": 3.8,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-004",
+            "self_score": 8.9,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-005",
+            "self_score": 6.5,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-006",
+            "self_score": 5.6,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-007",
+            "self_score": 3.4,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D5-008",
+            "self_score": 0.9,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "李四",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-001",
+            "self_score": 8.4,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-002",
+            "self_score": 3.3,
+            "evidence": "符合相关规定要求",
+            "assessor": "张三",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-003",
+            "self_score": 2.0,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-004",
+            "self_score": 5.0,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-005",
+            "self_score": 3.0,
+            "evidence": "符合相关规定要求",
+            "assessor": "张三",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-006",
+            "self_score": 8.0,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-007",
+            "self_score": 7.1,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "李四",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-008",
+            "self_score": 9.1,
+            "evidence": "季度检查记录完整，符合规范要求",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-009",
+            "self_score": 2.8,
+            "evidence": "符合相关规定要求",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          },
+          {
+            "indicator_code": "D6-010",
+            "self_score": 2.3,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "周七",
+            "assessed_at": "2026-05-16 09:05:12"
+          }
+        ]
+      },
+      {
+        "department": {
+          "name": "ICU"
+        },
+        "records": [
+          {
+            "indicator_code": "D1-001",
+            "self_score": 8.8,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "周七",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D1-002",
+            "self_score": 12.5,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D1-003",
+            "self_score": 8.8,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D1-004",
+            "self_score": 7.9,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D1-005",
+            "self_score": 8.4,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "周七",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D1-006",
+            "self_score": 3.7,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D1-007",
+            "self_score": 1.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-001",
+            "self_score": 4.2,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-002",
+            "self_score": 12.0,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "周七",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-003",
+            "self_score": 5.1,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-004",
+            "self_score": 10.0,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-005",
+            "self_score": 6.8,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-006",
+            "self_score": 3.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-007",
+            "self_score": 8.1,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-008",
+            "self_score": 5.5,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-009",
+            "self_score": 7.4,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-010",
+            "self_score": 3.1,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-011",
+            "self_score": 4.6,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-012",
+            "self_score": 3.2,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D2-013",
+            "self_score": 2.8,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-001",
+            "self_score": 3.4,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-002",
+            "self_score": 4.3,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-003",
+            "self_score": 6.9,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-004",
+            "self_score": 8.8,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-005",
+            "self_score": 4.7,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-006",
+            "self_score": 6.4,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-007",
+            "self_score": 6.9,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-008",
+            "self_score": 7.9,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-009",
+            "self_score": 3.6,
+            "evidence": "符合相关规定要求",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D3-010",
+            "self_score": 3.4,
+            "evidence": "定期维护保养，有设备维保记录",
+            "assessor": "周七",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-001",
+            "self_score": 14.7,
+            "evidence": "已完成自查整改，形成报告存档",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-002",
+            "self_score": 2.0,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-003",
+            "self_score": 2.5,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-004",
+            "self_score": 3.7,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-005",
+            "self_score": 5.1,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "陈九",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-006",
+            "self_score": 2.2,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-007",
+            "self_score": 3.0,
+            "evidence": "符合相关规定要求",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-008",
+            "self_score": 2.7,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D4-009",
+            "self_score": 4.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-001",
+            "self_score": 9.0,
+            "evidence": "已完成自查整改，形成报告存档",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-002",
+            "self_score": 7.0,
+            "evidence": "组织专项培训，有培训记录和签到表",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-003",
+            "self_score": 4.8,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-004",
+            "self_score": 1.4,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-005",
+            "self_score": 4.3,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-006",
+            "self_score": 5.1,
+            "evidence": "符合相关规定要求",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-007",
+            "self_score": 5.3,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D5-008",
+            "self_score": 9.5,
+            "evidence": "已完成自查整改，形成报告存档",
+            "assessor": "张三",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-001",
+            "self_score": 3.2,
+            "evidence": "符合相关规定要求",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-002",
+            "self_score": 6.7,
+            "evidence": "执行率达标，有数据统计和分析报告",
+            "assessor": "吴十",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-003",
+            "self_score": 7.7,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-004",
+            "self_score": 5.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "李四",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-005",
+            "self_score": 0.9,
+            "evidence": "符合相关规定要求",
+            "assessor": "王五",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-006",
+            "self_score": 8.6,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-007",
+            "self_score": 6.7,
+            "evidence": "配置符合标准要求，有相关资质证明",
+            "assessor": "赵六",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-008",
+            "self_score": 7.4,
+            "evidence": "纳入日常质控，有持续改进措施",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-009",
+            "self_score": 2.6,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "周七",
+            "assessed_at": "2026-05-14 09:05:12"
+          },
+          {
+            "indicator_code": "D6-010",
+            "self_score": 2.7,
+            "evidence": "有完整的管理台账和记录",
+            "assessor": "刘八",
+            "assessed_at": "2026-05-14 09:05:12"
+          }
+        ]
+      }
+    ]
+  }
+}

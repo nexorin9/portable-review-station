@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include requirements.txt
+include buymeacoffee.png
+recursive-include data *.json *.yml *.yaml
+recursive-include templates *.html
+recursive-include src *.py

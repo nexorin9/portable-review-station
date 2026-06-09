@@ -1,0 +1,500 @@
+{
+  "version": "1.0",
+  "description": "二级/三级综合医院评审指标体系",
+  "dimensions": [
+    {
+      "code": "D1",
+      "name": "资质管理",
+      "weight": 0.10,
+      "description": "医院执业资质、人员资质、技术准入管理"
+    },
+    {
+      "code": "D2",
+      "name": "医疗质量",
+      "weight": 0.25,
+      "description": "医疗质量管理与持续改进"
+    },
+    {
+      "code": "D3",
+      "name": "患者安全",
+      "weight": 0.20,
+      "description": "患者安全管理与风险防范"
+    },
+    {
+      "code": "D4",
+      "name": "护理管理",
+      "weight": 0.15,
+      "description": "护理质量管理与人力资源配置"
+    },
+    {
+      "code": "D5",
+      "name": "院感控制",
+      "weight": 0.15,
+      "description": "医院感染管理与传染病防控"
+    },
+    {
+      "code": "D6",
+      "name": "后勤管理",
+      "weight": 0.15,
+      "description": "后勤保障与设备设施管理"
+    }
+  ],
+  "indicators": [
+    {
+      "code": "D1-001",
+      "name": "医疗机构执业许可证公示",
+      "standard": "执业许可证按规定悬挂在醒目位置，内容完整有效",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D1-002",
+      "name": "医护人员执业资格",
+      "standard": "全部医护人员持证上岗，证书在有效期内",
+      "max_score": 15,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D1-003",
+      "name": "诊疗科目开展情况",
+      "standard": "在批准范围内开展诊疗科目，无超范围执业",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D1-004",
+      "name": "技术准入管理",
+      "standard": "新技术、新项目按规定申报审批，有完整档案",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D1-005",
+      "name": "大型医用设备配置许可",
+      "standard": "CT/MRI等大型设备有配置许可证并在醒目位置公示",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D1-006",
+      "name": "医院等级证明文件",
+      "standard": "医院等级证明文件齐全，公示于官方网站",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D1-007",
+      "name": "医保定点机构资质",
+      "standard": "医保定点医疗机构资质证书有效且公示",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "资质管理"
+    },
+    {
+      "code": "D2-001",
+      "name": "医疗质量管理制度完整性",
+      "standard": "有完整的医疗质量管理制度文件并定期修订",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-002",
+      "name": "病历书写质量",
+      "standard": "病历书写规范，甲级病历率≥90%，无丙级病历",
+      "max_score": 15,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-003",
+      "name": "手术安全核查制度",
+      "standard": "手术安全核查制度执行率100%，记录完整",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-004",
+      "name": "危急值报告制度",
+      "standard": "危急值报告制度完善，执行率≥95%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-005",
+      "name": "临床路径管理",
+      "standard": "临床路径入组率≥50%，完成率≥70%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-006",
+      "name": "单病种质量控制",
+      "standard": "纳入单病种管理的病种数≥10种，质量指标达标",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-007",
+      "name": "医疗质量管理委员会运作",
+      "standard": "医疗质量管理委员会每季度召开会议，有完整记录",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-008",
+      "name": "不良事件报告制度",
+      "standard": "不良事件主动报告制度健全，年报告率≥100例",
+      "max_score": 10,
+      "is_objective": 0,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-009",
+      "name": "处方点评制度",
+      "standard": "每月处方点评覆盖率≥10%，结果反馈改进",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-010",
+      "name": "抗菌药物使用管理",
+      "standard": "抗菌药物使用强度≤40DDDs，微生物送检率≥30%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-011",
+      "name": "围手术期管理",
+      "standard": "围手术期管理制度完善，并发症发生率低于基准值",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-012",
+      "name": "会诊制度执行",
+      "standard": "疑难病例会诊制度执行到位，会诊时效达标",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D2-013",
+      "name": "死亡病例讨论制度",
+      "standard": "死亡病例讨论制度落实，讨论率100%，记录规范",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "医疗质量"
+    },
+    {
+      "code": "D3-001",
+      "name": "患者身份识别制度",
+      "standard": "患者身份识别制度完善，执行率100%",
+      "max_score": 15,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-002",
+      "name": "用药安全",
+      "standard": "用药安全制度健全，高警示药品管理规范",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-003",
+      "name": "手术安全核查",
+      "standard": "手术安全核查Time-out执行率100%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-004",
+      "name": "跌倒/坠床防范",
+      "standard": "跌倒风险评估率≥90%，防范措施落实",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-005",
+      "name": "压力性损伤防范",
+      "standard": "压力性损伤风险评估率≥90%，预防措施落实",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-006",
+      "name": "管路安全管理",
+      "standard": "管路固定规范，防脱管措施落实",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-007",
+      "name": "患者隐私保护",
+      "standard": "患者隐私保护制度完善，查对制度落实",
+      "max_score": 10,
+      "is_objective": 0,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-008",
+      "name": "医疗器械安全",
+      "standard": "医疗器械不良事件报告制度健全，执行到位",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-009",
+      "name": "急救技能培训",
+      "standard": "全员急救技能培训覆盖率100%，考核合格",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D3-010",
+      "name": "患者安全文化",
+      "standard": "患者安全文化教育培训到位，知晓率≥95%",
+      "max_score": 5,
+      "is_objective": 0,
+      "dimension": "患者安全"
+    },
+    {
+      "code": "D4-001",
+      "name": "护理人员配置",
+      "standard": "床护比≥1:0.4（综合医院），符合标准",
+      "max_score": 15,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-002",
+      "name": "护理质量管理组织",
+      "standard": "护理质量管理委员会健全，季度活动有记录",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-003",
+      "name": "护理级别标注",
+      "standard": "护理级别标注规范，与医嘱一致",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-004",
+      "name": "护理文书书写",
+      "standard": "护理文书书写规范，合格率≥95%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-005",
+      "name": "分级护理制度",
+      "standard": "分级护理制度落实，护理措施与级别相符",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-006",
+      "name": "护理查房制度",
+      "standard": "护理查房制度落实，每周≥2次，记录完整",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-007",
+      "name": "护理人员培训",
+      "standard": "护理人员年度培训覆盖率100%，学分达标",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-008",
+      "name": "护理交接班制度",
+      "standard": "护理交接班制度落实，交班记录规范",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D4-009",
+      "name": "护理不良事件管理",
+      "standard": "护理不良事件主动报告率≥50例，分析整改到位",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "护理管理"
+    },
+    {
+      "code": "D5-001",
+      "name": "院感管理组织建设",
+      "standard": "院感管理委员会健全，专职人员配置符合要求",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-002",
+      "name": "院感监测体系",
+      "standard": "院感监测系统完善，监测数据完整准确",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-003",
+      "name": "手术部位感染监控",
+      "standard": "手术部位感染监测覆盖率100%，SSI发生率低于基准",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-004",
+      "name": "器械消毒灭菌管理",
+      "standard": "器械消毒灭菌管理规范，灭菌合格率100%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-005",
+      "name": "手卫生依从性",
+      "standard": "手卫生依从率≥80%，手卫生正确率≥75%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-006",
+      "name": "医疗废物管理",
+      "standard": "医疗废物分类收集，规范处置，无流失",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-007",
+      "name": "传染病报告管理",
+      "standard": "传染病报告及时率100%，报告卡填写完整",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D5-008",
+      "name": "多重耐药菌防控",
+      "standard": "多重耐药菌防控措施落实，感染率呈下降趋势",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "院感控制"
+    },
+    {
+      "code": "D6-001",
+      "name": "后勤管理制度建设",
+      "standard": "后勤管理制度健全，责任分工明确",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-002",
+      "name": "电力安全保障",
+      "standard": "双路供电或备用电源配置，紧急发电机能正常启动",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-003",
+      "name": "特种设备管理",
+      "standard": "特种设备（电梯、锅炉、氧舱等）定期检验合格",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-004",
+      "name": "医疗设备维护保养",
+      "standard": "医疗设备定期维护保养，故障率低于5%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-005",
+      "name": "安全保卫制度",
+      "standard": "安全保卫制度健全，视频监控全覆盖",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-006",
+      "name": "消防安全",
+      "standard": "消防设施完备，年度演练≥2次，合格率100%",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-007",
+      "name": "危化品管理",
+      "standard": "危化品储存使用规范，安全事故为零",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-008",
+      "name": "后勤应急预案",
+      "standard": "后勤应急预案完善，定期演练，有记录",
+      "max_score": 10,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-009",
+      "name": "能耗管理",
+      "standard": "水电气消耗统计完整，有节能降耗措施",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    },
+    {
+      "code": "D6-010",
+      "name": "食堂食品安全",
+      "standard": "食堂食品安全管理制度健全，从业人员健康证齐全",
+      "max_score": 5,
+      "is_objective": 1,
+      "dimension": "后勤管理"
+    }
+  ]
+}

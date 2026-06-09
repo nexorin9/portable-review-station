@@ -1,0 +1,29 @@
+version: 1.0.0
+review_standard:
+  name: 医院等级评审标准
+  version: 2020版
+  description: 综合医院评审标准（二级/三级）
+database:
+  path: data/review.db
+  backup_enabled: true
+  backup_dir: data/backups
+departments:
+  default_cycle_months: 6
+  reminder_days_before: 14
+  auto_create_default: true
+assessment:
+  pass_threshold: 90.0
+  weight_method: weighted_average
+  allow_partial_assessment: true
+report:
+  default_format: cli
+  html_template: templates/report_template.html
+  export_formats:
+  - cli
+  - html
+  - text
+  - csv
+logging:
+  enabled: false
+  level: INFO
+  file: logs/review_station.log
